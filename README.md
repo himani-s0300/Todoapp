@@ -98,7 +98,7 @@ Do not upload your actual `.env` file or secret values to GitHub.
 
 The application uses MongoDB to store user accounts and tasks.
 
-Make sure your MongoDB database is available and that your connection string is correctly configured in the `.env` file.
+Make sure MongoDB is available and that your connection string is correctly configured in the `.env` file.
 
 ### Step 6: Start the Backend Server
 
